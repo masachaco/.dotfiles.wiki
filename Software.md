@@ -5,6 +5,6 @@
 - XCode
     - https://developer.apple.com/jp/xcode/
 - XCode CLI Tool
-    - > xcode-select --install
+    - ``` xcode-select --install```
 - homebrew
     - https://brew.sh/index_ja
