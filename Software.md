@@ -10,3 +10,13 @@
     - https://developer.apple.com/download/more/
 - homebrew
     - https://brew.sh/index_ja
+- zsh
+    - brew install zsh
+- emacs
+    - brew install emacs
+- nodebrew
+    - https://github.com/hokaccha/nodebrew
+- npm
+    - brew install npm
+- Google 日本語入力
+    - https://www.google.co.jp/ime/
